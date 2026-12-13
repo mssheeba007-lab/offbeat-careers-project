@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offbeat Careers</title>
+  <meta name="description" content="Discover careers beyond doctor and engineer, with a roadmap, the skills you need and where to start.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo">
+      <span class="logo-box"></span>
+      Offbeat Careers
+    </a>
+    <nav class="nav">
+      <a href="#explore">Explore</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <span class="badge-top">Made for students who want more options</span>
+    <h1>Careers beyond doctor and engineer.</h1>
+    <p class="hero-text">
+      Discover real careers you may never have heard of, with a roadmap,
+      the skills you need and where to start.
+    </p>
+
+    <div class="search">
+      <input type="text" id="search-input" placeholder="Search careers, e.g. tester, mapping, design">
+      <button type="button" id="search-btn">Search</button>
+    </div>
+
+    <div class="filters">
+      <button class="pill active" data-filter="all">All</button>
+      <button class="pill" data-filter="tech">Tech</button>
+      <button class="pill" data-filter="design">Design &amp; Creative</button>
+      <button class="pill" data-filter="data">Data &amp; Research</button>
+      <button class="pill" data-filter="business">Business</button>
+      <button class="pill" data-filter="env">Environment &amp; Agriculture</button>
+    </div>
+  </section>
+
+  <!-- Career cards -->
+  <main class="container">
+    <section id="explore">
+      <h2>Explore offbeat careers</h2>
+
+      <div class="cards">
+        <div class="card career-card" data-category="tech" data-keywords="qa quality assurance testing manual automation">
+          <span class="tag tech">Tech</span>
+          <h3>Software Tester</h3>
+          <p>Finds bugs before users do. A common first step into IT.</p>
+          <a href="#inside" class="roadmap-link" data-career="tester">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="tech" data-keywords="sre devops reliability cloud linux infrastructure">
+          <span class="tag tech">Tech</span>
+          <h3>Site Reliability Engineer (SRE)</h3>
+          <p>Keeps websites and apps running smoothly, even when millions of people use them.</p>
+          <a href="#inside" class="roadmap-link" data-career="sre">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="tech" data-keywords="ai labeling labelling machine learning data entry">
+          <span class="tag tech">Tech</span>
+          <h3>Data Annotator</h3>
+          <p>Labels images, text and audio so AI systems can learn from them.</p>
+          <a href="#inside" class="roadmap-link" data-career="annotator">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="design" data-keywords="ux ui user experience interface figma wireframe prototype research">
+          <span class="tag design">Design &amp; Creative</span>
+          <h3>UX Designer</h3>
+          <p>Designs apps and websites so they are easy and enjoyable to use.</p>
+          <a href="#inside" class="roadmap-link" data-career="ux">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="design" data-keywords="animation after effects video editing motion design">
+          <span class="tag design">Design &amp; Creative</span>
+          <h3>Motion Graphic Designer</h3>
+          <p>Makes animated titles, logos and explainer videos for brands and apps.</p>
+          <a href="#inside" class="roadmap-link" data-career="mgd">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="design" data-keywords="sound music podcast studio mixing mastering recording">
+          <span class="tag design">Design &amp; Creative</span>
+          <h3>Audio Engineer</h3>
+          <p>Records, mixes and cleans up sound for music, films, podcasts and games.</p>
+          <a href="#inside" class="roadmap-link" data-career="audio">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="data" data-keywords="genomics biotech biology coding python r dna">
+          <span class="tag data">Data &amp; Research</span>
+          <h3>Bioinformatics Analyst</h3>
+          <p>Uses code and data to study DNA, genes and proteins.</p>
+          <a href="#inside" class="roadmap-link" data-career="bioinfo">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="data" data-keywords="microbiology lab laboratory pharma biotech bacteria">
+          <span class="tag data">Data &amp; Research</span>
+          <h3>Microbiologist</h3>
+          <p>Studies bacteria, viruses and fungi to keep food, medicines and hospitals safe.</p>
+          <a href="#inside" class="roadmap-link" data-career="microbio">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="data" data-keywords="gis maps mapping remote sensing satellite qgis arcgis">
+          <span class="tag data">Data &amp; Research</span>
+          <h3>Geospatial Analyst</h3>
+          <p>Uses satellite images and mapping tools to answer questions about land, cities and the environment.</p>
+          <a href="#inside" class="roadmap-link" data-career="geo">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="business" data-keywords="edtech elearning courses teaching training learning design lms">
+          <span class="tag business">Business</span>
+          <h3>Ed Tech Instructional Designer</h3>
+          <p>Designs online courses, videos and quizzes that help people learn.</p>
+          <a href="#inside" class="roadmap-link" data-career="instdesign">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="business" data-keywords="social media community discord moderation engagement events">
+          <span class="tag business">Business</span>
+          <h3>Community Manager</h3>
+          <p>Builds and looks after an online community of customers, fans or learners.</p>
+          <a href="#inside" class="roadmap-link" data-career="community">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="business" data-keywords="digital marketing commission blogging seo influencer links">
+          <span class="tag business">Business</span>
+          <h3>Affiliate Marketing</h3>
+          <p>Earns a commission by promoting other companies&#x27; products and bringing them customers.</p>
+          <a href="#inside" class="roadmap-link" data-career="affiliate">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="env" data-keywords="forest animals zoology wildlife ecology field research">
+          <span class="tag env">Environment &amp; Agriculture</span>
+          <h3>Wildlife Biologist</h3>
+          <p>Studies wild animals and their habitats to help protect them.</p>
+          <a href="#inside" class="roadmap-link" data-career="wildlife">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="env" data-keywords="ecology research biodiversity conservation environment science">
+          <span class="tag env">Environment &amp; Agriculture</span>
+          <h3>Conservation Researcher</h3>
+          <p>Researches how to protect species, forests and rivers using field work and data.</p>
+          <a href="#inside" class="roadmap-link" data-career="conservation">View roadmap →</a>
+        </div>
+
+        <div class="card career-card" data-category="env" data-keywords="eia pollution sustainability environment compliance impact assessment">
+          <span class="tag env">Environment &amp; Agriculture</span>
+          <h3>Environmental Consultant</h3>
+          <p>Helps companies and projects follow environmental rules and reduce harm to nature.</p>
+          <a href="#inside" class="roadmap-link" data-career="envconsult">View roadmap →</a>
+        </div>
+      </div>
+      <p id="no-results" class="no-results" hidden>No careers found. Try another word or pick "All".</p>
+    </section>
+
+    <!-- Inside every career -->
+    <section id="how" class="inside"><span id="inside"></span>
+      <h2>Inside every career</h2>
+      <p class="subtext">Each page shows the same four things, so you can compare easily.</p>
+
+      <div class="inside-grid">
+        <div class="card big">
+          <h3 id="roadmap-title">UX Designer: roadmap</h3>
+          <ol class="steps" id="roadmap-steps">
+            <li><span>1</span>Learn UX basics: user research, wireframes, usability and Figma</li>
+            <li><span>2</span>Redesign an app you use, from research to a clickable prototype</li>
+            <li><span>3</span>Build a portfolio with two or three case studies that show your process</li>
+            <li><span>4</span>Apply for internships and junior UX or UI roles</li>
+          </ol>
+        </div>
+
+        <div class="card big">
+          <h3>Quick facts</h3>
+
+          <div class="fact">
+            <h4>Salary in India (approximate)</h4>
+            <p id="fact-salary">About ₹1 to 4.7 lakh per year for freshers (Junior UI UX Designer). Source: AmbitionBox, checked Dec 2026.</p>
+          </div>
+          <div class="fact">
+            <h4>Skills you need</h4>
+            <p id="fact-skills">Figma, user research, wireframing and prototyping, visual design basics, usability testing, clear communication</p>
+          </div>
+          <div class="fact">
+            <h4>Where to find jobs</h4>
+            <p id="fact-jobs">Product companies, startups, design studios and IT firms. Try LinkedIn, Naukri, Wellfound, Behance and Internshala.</p>
+          </div>
+          <div class="fact">
+            <h4>Things to know</h4>
+            <p id="fact-note">Your portfolio matters more than your degree. Entry-level hiring is competitive, and many job posts mix UI and UX, so expect some visual design work too.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="back-link"><a href="#explore">↑ Back to all careers</a></p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <h2>About this site</h2>
+      <p>
+        Offbeat Careers is a student project that shows careers beyond doctor and engineer,
+        each with a simple roadmap, the skills you need and where to look for jobs.
+      </p>
+      <p>
+        Salary figures are approximate ranges for India, mostly self-reported on sites like
+        AmbitionBox and PayScale (checked December 2026). Real pay varies by company, city
+        and experience, so use these numbers as a rough guide only.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <h3>Offbeat Careers</h3>
+    <p>Discover careers beyond doctor and engineer. Built for BUILD 4 ALL 2026.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

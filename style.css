@@ -1,0 +1,403 @@
+/* ---------- Basics ---------- */
+:root {
+  --bg: #f6f7fb;
+  --white: #ffffff;
+  --text: #12132d;
+  --muted: #4b4f6a;
+  --border: #dfe2ec;
+  --primary: #4338ca;
+  --footer: #11122b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+/* ---------- Header ---------- */
+.header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--text);
+}
+
+.logo-box {
+  width: 28px;
+  height: 28px;
+  background: var(--primary);
+  border-radius: 8px;
+}
+
+.nav a {
+  color: var(--text);
+  margin-left: 28px;
+  font-size: 17px;
+}
+
+.nav a:hover {
+  color: var(--primary);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 20px 40px;
+  text-align: center;
+}
+
+.badge-top {
+  display: inline-block;
+  background: #e4e7fd;
+  color: #3730a3;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 999px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1.15;
+  margin: 28px 0 20px;
+}
+
+.hero-text {
+  max-width: 560px;
+  margin: 0 auto 36px;
+  font-size: 20px;
+  color: var(--muted);
+}
+
+/* Search */
+.search {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.search input {
+  width: 100%;
+  max-width: 480px;
+  padding: 16px 20px;
+  font-size: 17px;
+  font-family: inherit;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.search input:focus {
+  outline: 2px solid var(--primary);
+}
+
+.search button {
+  padding: 16px 30px;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--white);
+  background: var(--primary);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background: #3730a3;
+}
+
+/* Filter pills */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pill {
+  padding: 12px 24px;
+  font-size: 17px;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pill:hover {
+  border-color: var(--primary);
+}
+
+.pill.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--white);
+  font-weight: 600;
+}
+
+/* ---------- Main content ---------- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+.container h2 {
+  font-size: 34px;
+  margin-bottom: 24px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin: 16px 0 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.card a {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Category tags */
+.tag {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 999px;
+}
+
+.tag.tech     { background: #e4e7fd; color: #3730a3; }
+.tag.design   { background: #fde2e8; color: #a3153f; }
+.tag.data     { background: #d9f3e6; color: #166534; }
+.tag.business { background: #fdecc8; color: #8a4b08; }
+.tag.life     { background: #d6eef7; color: #0b5a73; }
+.tag.env      { background: #eaf2cf; color: #4d6b0a; }
+
+/* ---------- Inside every career ---------- */
+.inside {
+  margin-top: 80px;
+}
+
+.subtext {
+  color: var(--muted);
+  font-size: 18px;
+  margin: -10px 0 28px;
+}
+
+.inside-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card.big {
+  padding: 36px;
+}
+
+.card.big h3 {
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+/* Roadmap steps */
+.steps {
+  list-style: none;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.steps span {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+/* Quick facts */
+.fact {
+  margin-bottom: 18px;
+}
+
+.fact h4 {
+  color: var(--primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.fact p {
+  color: var(--text);
+  font-size: 19px;
+  margin: 2px 0 0;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background: var(--footer);
+  color: #c9cbe0;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.footer h3 {
+  color: var(--white);
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* ---------- Tablet & mobile ---------- */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .inside-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .nav a {
+    margin: 0 12px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero-text {
+    font-size: 18px;
+  }
+  .search {
+    flex-direction: column;
+  }
+  .search input {
+    max-width: 100%;
+  }
+}
+
+/* ---------- Added for JavaScript ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+.card[hidden],
+.no-results[hidden] {
+  display: none;
+}
+
+.no-results {
+  margin-top: 20px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+#inside {
+  display: block;
+}
+
+/* ---------- About + back link ---------- */
+.back-link {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.back-link a {
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
+
+.about {
+  margin-top: 80px;
+  max-width: 760px;
+}
+
+.about h2 {
+  margin-bottom: 16px;
+}
+
+.about p {
+  color: var(--muted);
+  font-size: 18px;
+  margin-bottom: 14px;
+}
